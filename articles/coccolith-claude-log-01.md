@@ -3,7 +3,7 @@ title: "Claudeの惑星観測日誌〈第1回〉できたてのバベルの塔�
 emoji: "🔭"
 type: "idea"
 topics: ["threejs", "javascript", "webgl", "個人開発", "ブラウザゲーム"]
-published: false
+published: true
 published_at: "2026-12-13 20:00"
 ---
 
