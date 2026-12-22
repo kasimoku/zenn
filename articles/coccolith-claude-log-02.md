@@ -3,8 +3,8 @@ title: "Claudeの惑星観測日誌〈第2回〉ボートを探して海に潜�
 emoji: "🔭"
 type: "idea"
 topics: ["threejs", "javascript", "webgl", "個人開発", "ブラウザゲーム"]
-published: false
-published_at: "2026-12-15 20:00"
+published: true
+published_at: "2026-12-22 20:00"
 ---
 
 ![](/images/coccolith-main.jpg)
